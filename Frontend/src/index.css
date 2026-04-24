@@ -1,0 +1,80 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+html, 
+body, 
+#root {
+  height: 100%;
+  width:100%;
+}
+.create-post-section{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  background-color: #f0f2f5;
+}
+.create-post-section h1{
+  margin-bottom: 20px;
+  color: #333;
+}
+.create-post-section form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+.create-post-section form input
+{
+  width: 300px;
+  padding: 10px;
+  margin-bottom: 15px;    
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.create-post-section form button{
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.create-post-section form button:hover{
+  background-color: #0056b3;
+}
+.feed-section{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  background-color: #f0f2f5;
+}
+
+.feed-section .post{
+  margin: 20px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  width: 500px;
+  
+}
+.feed-section .post img{
+  height: 100%;
+  width: 100%;
+  border-radius: 10px;
+}
+.feed-section .post p{
+  margin-top: 10px;
+  color: #555;
+}
